@@ -1,0 +1,102 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "ApiTenis",
+    "version": "1.0"
+  },
+  "paths": {
+    "/api/Tenis/GetModelos": {
+      "get": {
+        "tags": [
+          "Tenis"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Tenis/GetPortadas": {
+      "get": {
+        "tags": [
+          "Tenis"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Tenis/GetImagenesModeloColor": {
+      "get": {
+        "tags": [
+          "Tenis"
+        ],
+        "parameters": [
+          {
+            "name": "id_modelo",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "id_color",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Tenis/GetTallaModeloColor": {
+      "get": {
+        "tags": [
+          "Tenis"
+        ],
+        "parameters": [
+          {
+            "name": "id_modelo",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "id_color",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Tenis/GetTallas": {
+      "get": {
+        "tags": [
+          "Tenis"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    }
+  },
+  "components": { }
+}

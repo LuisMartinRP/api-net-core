@@ -1,0 +1,119 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Luis Martin R.P\\Documents\\Apitenis\\ApiTenis\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{84ACC834-5291-4876-942D-FF76D9A26D2B}|ApiTenis.csproj|c:\\users\\luis martin r.p\\documents\\apitenis\\apitenis\\models\\database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84ACC834-5291-4876-942D-FF76D9A26D2B}|ApiTenis.csproj|solutionrelative:models\\database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84ACC834-5291-4876-942D-FF76D9A26D2B}|ApiTenis.csproj|c:\\users\\luis martin r.p\\documents\\apitenis\\apitenis\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84ACC834-5291-4876-942D-FF76D9A26D2B}|ApiTenis.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84ACC834-5291-4876-942D-FF76D9A26D2B}|ApiTenis.csproj|c:\\users\\luis martin r.p\\documents\\apitenis\\apitenis\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84ACC834-5291-4876-942D-FF76D9A26D2B}|ApiTenis.csproj|solutionrelative:controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84ACC834-5291-4876-942D-FF76D9A26D2B}|ApiTenis.csproj|c:\\users\\luis martin r.p\\documents\\apitenis\\apitenis\\models\\modelo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84ACC834-5291-4876-942D-FF76D9A26D2B}|ApiTenis.csproj|solutionrelative:models\\modelo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84ACC834-5291-4876-942D-FF76D9A26D2B}|ApiTenis.csproj|c:\\users\\luis martin r.p\\documents\\apitenis\\apitenis\\models\\imagenmodelo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84ACC834-5291-4876-942D-FF76D9A26D2B}|ApiTenis.csproj|solutionrelative:models\\imagenmodelo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84ACC834-5291-4876-942D-FF76D9A26D2B}|ApiTenis.csproj|c:\\users\\luis martin r.p\\documents\\apitenis\\apitenis\\models\\tallas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84ACC834-5291-4876-942D-FF76D9A26D2B}|ApiTenis.csproj|solutionrelative:models\\tallas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Tallas.cs",
+              "DocumentMoniker": "C:\\Users\\Luis Martin R.P\\Documents\\Apitenis\\ApiTenis\\Models\\Tallas.cs",
+              "RelativeDocumentMoniker": "Models\\Tallas.cs",
+              "ToolTip": "C:\\Users\\Luis Martin R.P\\Documents\\Apitenis\\ApiTenis\\Models\\Tallas.cs",
+              "RelativeToolTip": "Models\\Tallas.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T05:03:07.68Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Luis Martin R.P\\Documents\\Apitenis\\ApiTenis\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Luis Martin R.P\\Documents\\Apitenis\\ApiTenis\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T01:20:16.62Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ImagenModelo.cs",
+              "DocumentMoniker": "C:\\Users\\Luis Martin R.P\\Documents\\Apitenis\\ApiTenis\\Models\\ImagenModelo.cs",
+              "RelativeDocumentMoniker": "Models\\ImagenModelo.cs",
+              "ToolTip": "C:\\Users\\Luis Martin R.P\\Documents\\Apitenis\\ApiTenis\\Models\\ImagenModelo.cs",
+              "RelativeToolTip": "Models\\ImagenModelo.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAwDUAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T16:23:10.762Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Modelo.cs",
+              "DocumentMoniker": "C:\\Users\\Luis Martin R.P\\Documents\\Apitenis\\ApiTenis\\Models\\Modelo.cs",
+              "RelativeDocumentMoniker": "Models\\Modelo.cs",
+              "ToolTip": "C:\\Users\\Luis Martin R.P\\Documents\\Apitenis\\ApiTenis\\Models\\Modelo.cs",
+              "RelativeToolTip": "Models\\Modelo.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAYwBAAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T23:14:30.642Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DataBase.cs",
+              "DocumentMoniker": "C:\\Users\\Luis Martin R.P\\Documents\\Apitenis\\ApiTenis\\Models\\DataBase.cs",
+              "RelativeDocumentMoniker": "Models\\DataBase.cs",
+              "ToolTip": "C:\\Users\\Luis Martin R.P\\Documents\\Apitenis\\ApiTenis\\Models\\DataBase.cs",
+              "RelativeToolTip": "Models\\DataBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T04:59:38.373Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\Luis Martin R.P\\Documents\\Apitenis\\ApiTenis\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\Luis Martin R.P\\Documents\\Apitenis\\ApiTenis\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T04:56:23.95Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

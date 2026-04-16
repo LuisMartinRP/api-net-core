@@ -1,0 +1,6 @@
+@ApiTenis_HostAddress = http://localhost:5198
+
+GET {{ApiTenis_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

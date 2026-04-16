@@ -1,0 +1,13 @@
+C:\Users\Luis Martin R.P\Documents\Apitenis\ApiTenis\obj\Release\net8.0\PubTmp\Out\ApiTenis.exe
+C:\Users\Luis Martin R.P\Documents\Apitenis\ApiTenis\obj\Release\net8.0\PubTmp\Out\appsettings.Development.json
+C:\Users\Luis Martin R.P\Documents\Apitenis\ApiTenis\obj\Release\net8.0\PubTmp\Out\appsettings.json
+C:\Users\Luis Martin R.P\Documents\Apitenis\ApiTenis\obj\Release\net8.0\PubTmp\Out\ApiTenis.dll
+C:\Users\Luis Martin R.P\Documents\Apitenis\ApiTenis\obj\Release\net8.0\PubTmp\Out\ApiTenis.deps.json
+C:\Users\Luis Martin R.P\Documents\Apitenis\ApiTenis\obj\Release\net8.0\PubTmp\Out\ApiTenis.runtimeconfig.json
+C:\Users\Luis Martin R.P\Documents\Apitenis\ApiTenis\obj\Release\net8.0\PubTmp\Out\ApiTenis.pdb
+C:\Users\Luis Martin R.P\Documents\Apitenis\ApiTenis\obj\Release\net8.0\PubTmp\Out\Microsoft.OpenApi.dll
+C:\Users\Luis Martin R.P\Documents\Apitenis\ApiTenis\obj\Release\net8.0\PubTmp\Out\Npgsql.dll
+C:\Users\Luis Martin R.P\Documents\Apitenis\ApiTenis\obj\Release\net8.0\PubTmp\Out\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\Luis Martin R.P\Documents\Apitenis\ApiTenis\obj\Release\net8.0\PubTmp\Out\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\Luis Martin R.P\Documents\Apitenis\ApiTenis\obj\Release\net8.0\PubTmp\Out\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\Luis Martin R.P\Documents\Apitenis\ApiTenis\obj\Release\net8.0\PubTmp\Out\System.Diagnostics.DiagnosticSource.dll

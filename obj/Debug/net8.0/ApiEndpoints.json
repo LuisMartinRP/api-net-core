@@ -1,0 +1,74 @@
+[
+  {
+    "ContainingType": "ApiTenis.Controllers.TenisController",
+    "Method": "GetImagenesModeloColor",
+    "RelativePath": "api/Tenis/GetImagenesModeloColor",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id_modelo",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "id_color",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ApiTenis.Controllers.TenisController",
+    "Method": "GetModelos",
+    "RelativePath": "api/Tenis/GetModelos",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ApiTenis.Controllers.TenisController",
+    "Method": "GetPortadas",
+    "RelativePath": "api/Tenis/GetPortadas",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ApiTenis.Controllers.TenisController",
+    "Method": "GetTallaModeloColor",
+    "RelativePath": "api/Tenis/GetTallaModeloColor",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id_modelo",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "id_color",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ApiTenis.Controllers.TenisController",
+    "Method": "GetTallas",
+    "RelativePath": "api/Tenis/GetTallas",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]
